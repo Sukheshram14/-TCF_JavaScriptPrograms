@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Constructor Example</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+  </style>
+</head>
+<body>
+  <h2>Constructor Function Example</h2>
+  <p id="output"></p>
+
+  <script>
+    function Car(brand, model) {
+      this.brand = brand;
+      this.model = model;
+    }
+
+    const myCar = new Car("Toyota", "Corolla");
+
+    document.getElementById("output").textContent = 
+      `My car is a ${myCar.brand} ${myCar.model}.`;
+  </script>
+</body>
+</html>

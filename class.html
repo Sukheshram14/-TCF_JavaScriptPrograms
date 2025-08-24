@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Class Example</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+  </style>
+</head>
+<body>
+  <h2>Class Example</h2>
+  <p id="output"></p>
+
+  <script>
+    class Animal {
+      constructor(name) {
+        this.name = name;
+      }
+      speak() {
+        return `${this.name} makes a noise.`;
+      }
+    }
+
+    const dog = new Animal("Dog");
+    document.getElementById("output").textContent = dog.speak();
+  </script>
+</body>
+</html>

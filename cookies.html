@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cookies Example</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    input, button { margin: 5px; padding: 6px; }
+  </style>
+</head>
+<body>
+  <h2>Cookies Example</h2>
+  
+  <input type="text" id="username" placeholder="Enter username">
+
+  <button onclick="setCookie()">Set Cookie</button>
+  <button onclick="getCookies()">Get All Cookies</button>
+  <button onclick="deleteCookie()">Delete Cookie</button>
+  
+  <p id="output"></p>
+
+  <script>
+    // Set cookie from input
+    function setCookie() {
+      const value = document.getElementById("username").value;
+
+      
+      if (!value) {
+        document.getElementById("output").textContent = "Please enter a value!";
+        return;
+      }
+      
+      document.cookie = "username=" + encodeURIComponent(value) + "; path=/ ;";
+      document.getElementById("output").textContent = "Cookie has been set!";
+    }
+
+    // Show all cookies
+    function getCookies() {
+      document.getElementById("output").textContent = "Cookies: " + document.cookie ;
+    }
+
+    // Delete specific cookie (always use same path as set)
+    function deleteCookie() {
+      const path = document.getElementById("path").value || "/";
+      document.cookie = "username=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=" + path + ";";
+      document.getElementById("output").textContent = "Cookie has been deleted!";
+    }
+  </script>
+</body>
+</html>

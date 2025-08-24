@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Object Example</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+  </style>
+</head>
+<body>
+  <h2>Object Example</h2>
+  <p id="output"></p>
+
+  <script>
+    const person = {
+      name: "Alice",
+      age: 25,
+      greet: function() {
+        return `Hello, my name is ${this.name} and I am ${this.age} years old.`;
+      }
+    };
+
+    document.getElementById("output").textContent = person.greet();
+  </script>
+</body>
+</html>

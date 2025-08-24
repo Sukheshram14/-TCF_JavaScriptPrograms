@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Event Handling Example</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    button { padding: 10px; }
+  </style>
+</head>
+<body>
+  <h2>Event Handling Example</h2>
+  <button id="btn">Click Me</button>
+  <p id="output"></p>
+
+  <script>
+    document.getElementById("btn").addEventListener("click", function() {
+      document.getElementById("output").textContent = "Button was clicked!";
+    });
+  </script>
+</body>
+</html>
